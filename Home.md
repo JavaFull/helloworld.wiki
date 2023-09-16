@@ -52,8 +52,8 @@
 所以要针对不同的上下文环境，做出不同的反应，使用不同的方案。
 
 也可以联想到架构的三原则之一，演进（其他两个是简单、合适）原则，架构不是一蹴而就，无中生有，是不断演进的。
-![](assert/WechatIMG11.jpeg)
-![](assert/WechatIMG12.jpeg)
+![](https://github.com/JavaFull/helloworld/blob/main/assert/WechatIMG11.jpeg)
+![](https://github.com/JavaFull/helloworld/blob/main/assert/WechatIMG12.jpeg)
 
 > 昨天（11月5日）去浙江省科技馆刚好看到了上面的文字和实验，拍了两张照片
 
