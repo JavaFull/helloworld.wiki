@@ -83,17 +83,25 @@
 - [陌溪的学习笔记](http://note.moguit.cn/#/)
 - [死磕Java](https://www.skjava.com/)
 - [芋道源码](https://www.iocoder.cn/)
+- Mybatis
+
+## Springboot技术体系
 - [spring-boot-bulking](https://github.com/aalansehaiyang/spring-boot-bulking)
 - [spring-boot](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzg2NzYyNjQzNg==&action=getalbum&album_id=1874600102896467974#wechat_redirect)
-- Mybatis
-## 微服务技术栈
-- [RuoYi-Cloud](https://github.com/yangzongzhuan/RuoYi-Cloud)([国内站点](https://gitee.com/y_project/RuoYi-Cloud))
+
+## SpringCloud微服务技术体系
 - Spring Cloud Gateway
 - Ribbon负载均衡
 - Open Feign生命式HTTP调用客户端
 - Sentinel熔断、限流、降级
 - Nacos注册中心/配置中心
 - [Spring Cloud进阶](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=MzU3MDAzNDg1MA==&action=getalbum&album_id=2042874937312346114&scene=173&from_msgid=2247517680&from_itemidx=1&count=3&nolastread=1#wechat_redirect)
+
+## 项目实战
+- [基于RocketMQ的互联网酒店预订系统项目实战](https://apppukyptrl1086.pc.xiaoe-tech.com/p/t_pc/course_pc_detail/column/p_5fd03fb3e4b04db7c093b40c)
+- [RuoYi-Cloud](https://github.com/yangzongzhuan/RuoYi-Cloud)([国内站点](https://gitee.com/y_project/RuoYi-Cloud))
+
+
 ## 分布式架构技术
 - [左耳听风，分布式系统技术栈](https://time.geekbang.org/column/article/1512)
 - [软件架构设计](https://weread.qq.com/web/bookDetail/ac4325c071848780ac4f8d8)
@@ -136,6 +144,7 @@
 
 
 ## 方案设计
+- [凤凰架构](http://icyfenix.cn/)
 - [架构师之路](https://www.w3cschool.cn/architectroad/)
 - [电商技术](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzg2NzYyNjQzNg==&action=getalbum&album_id=1874603714678751240#wechat_redirect)
 - [架构设计](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzg2NzYyNjQzNg==&action=getalbum&album_id=1874615391855968264&scene=173&from_msgid=2247484799&from_itemidx=1&count=3&nolastread=1#wechat_redirect)
@@ -145,6 +154,7 @@
 - 设计原则、设计模式
   
 ## 大数据技术
+- [大数据基础 22 讲](https://kaiwu.lagou.com/course/courseInfo.htm?courseId=615#/detail/pc?id=6513)
 - Flink
   - [尚硅谷大数据之Flink实时数仓3.0](https://www.bilibili.com/video/BV1TG411a7nL/?spm_id_from=333.999.0.0&vd_source=d4842a1fb1b7f14826addcf047c30414)
   - [尚硅谷Flink1.13](https://www.bilibili.com/video/BV133411s7Sa/?spm_id_from=333.999.0.0&vd_source=d4842a1fb1b7f14826addcf047c30414)
@@ -154,6 +164,8 @@
 - Vector
 
 ## 面试
+- [Java面试导航[yddm]](https://www.yuque.com/tom666/fzvous/)
+- [Java技术体系[tzkz]](https://www.yuque.com/tom666/daohang)
 - [我想进大厂](https://mp.weixin.qq.com/mp/appmsgalbum?__biz=Mzg2NzYyNjQzNg==&action=getalbum&album_id=1911852085562703875&scene=126#wechat_redirect)
 - [大厂面试重点](https://mp.weixin.qq.com/s/AFoxufhKBkL6S5pgWE2ISQ)
 - [重点知识点串讲‼️](https://lagou.feishu.cn/base/bascnjvTR7K2iVIKZ0FG0JuVcZc?table=tblNgqOOasDAvNM5&view=vew8bMFTac)
@@ -166,6 +178,7 @@
 - [小厂后端10连问](https://juejin.cn/post/7079569282887057439)
 - [oppo后端16连问](https://juejin.cn/post/7087729302103392264)
 - [Java面试题汇总](https://mp.weixin.qq.com/s/SARLx_J5oK6nYbby5YBxAg)
+- [尼恩面试宝典](https://pan.baidu.com/disk/main?from=homeSave&_at_=1694872918583#/index?category=all&path=%2F%E6%8A%80%E6%9C%AF%E8%AF%BE%E7%A8%8B%2F%E4%BA%B2%E6%89%8B%E8%B5%A0%E9%80%81%E3%80%8A%E5%B0%BC%E6%81%A9%E9%9D%A2%E8%AF%95%E5%AE%9D%E5%85%B8%E3%80%8B%E3%80%8A%E9%AB%98%E5%B9%B6%E5%8F%91%E4%B8%89%E9%83%A8%E6%9B%B2%E3%80%8B)
 
 ## 业务架构设计
 - DDD领域驱动设计
@@ -180,6 +193,12 @@
   - CI/CD，自动化构建、打包、部署
 
 # 技术方案积累
+
+- [业务系统解决方案](https://www.yuque.com/jinxin2026/tdz3ca/bylhbls4lhr8gesw)
+
+# 技术学习日报
+
+[技术学习日报](https://www.yuque.com/jinxin2026/pnh7po/yhcqg86bat46dimb)
 
 # 谁在招聘
   - https://github.com/ruanyf/weekly/issues/2666
